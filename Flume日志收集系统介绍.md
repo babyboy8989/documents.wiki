@@ -9,6 +9,21 @@
 **Flume的核心是把数据从数据源收集起来，再送到目的地。为了保证输送一定成功，在送到目的地之前，会先缓存数据，待数据真正到达目的地后，删除自己缓存的数据。**
 ![Flume数据流流向示意图](https://github.com/babyboy8989/documents/blob/master/images/flume-flow.png)
 ## 核心概念
+### Client
+**Client是这样一个实体，他将原始的log包装成Events，并且将这些Events发送到一个或多个Agent中。**
+* 生产数据，运行在一个独立的线程。
+* 目的是从数据源系统中解耦Flume。
+* 在Flume的拓扑结构中不是必须的。
+* 可以使用Client SDK（org.apache.flume.api）定制特定的Client。
+
+### Event
+### Agent
+### Source
+### Channel
+### Sink
+### Interceptor
+### Channel Selector
+### Sink Processor
 # 常见组件介绍
 # 软件部署使用
 # 插件开发
